@@ -1,0 +1,10 @@
+{
+  "id": "agent-models",
+  "name": "Agent Models",
+  "description": "Exposes GET /v1/models returning configured agents in OpenAI models format",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

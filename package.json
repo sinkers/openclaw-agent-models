@@ -1,0 +1,8 @@
+{
+  "name": "agent-models",
+  "version": "1.0.0",
+  "description": "Exposes GET /v1/models on the OpenClaw gateway — returns configured agents in OpenAI models format",
+  "openclaw": {
+    "extensions": ["./index.ts"]
+  }
+}
